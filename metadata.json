@@ -1,0 +1,6 @@
+{
+  "name": "Backup Buddy",
+  "description": "Intelligent shared mobility platform with multi-passenger route splitting, distance-based fare calculation, backup driver matching, and cloud journey snapshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
